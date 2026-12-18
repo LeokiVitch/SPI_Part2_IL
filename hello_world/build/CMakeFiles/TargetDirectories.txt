@@ -1,0 +1,3 @@
+C:/MyVivadoHw/ProjectCode/SpiPart2V3/spi_part2_vitis/hello_world/build/CMakeFiles/hello_world.elf.dir
+C:/MyVivadoHw/ProjectCode/SpiPart2V3/spi_part2_vitis/hello_world/build/CMakeFiles/edit_cache.dir
+C:/MyVivadoHw/ProjectCode/SpiPart2V3/spi_part2_vitis/hello_world/build/CMakeFiles/rebuild_cache.dir
