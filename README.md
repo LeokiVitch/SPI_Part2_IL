@@ -11,6 +11,7 @@ I began by packaging the SPI master from Part 1 into a custom AXI4-Lite IP calle
 I then connected the custom IP to the Zynq Processing System through the AXI Interconnect and configured the system clock to 50 MHz. I added the pin constraints for the PMOD ALS sensor, generated the bitstream, and exported the hardware platform to Vitis.
 
 ### Vivado Block Diagram
+<img width="1068" height="456" alt="image" src="https://github.com/user-attachments/assets/f6381f29-6359-4579-98be-12b5e3c8907e" />
 
 
 ## Verification and Results
@@ -19,11 +20,11 @@ I created an AXI4-Lite testbench to test the register read and write operations,
 
 In Vitis, I developed a C program with a serial menu that allowed the user to enable and disable the SPI controller, perform individual sensor readings, display register values, adjust the clock divider, and reset the controller. I also implemented a function to collect 16 consecutive light readings and calculate the minimum, average, and maximum values.
 
-### Simulation Waveforms
-
+### Waveforms 
+Same as SPI 1. 
 
 ### PuTTY Terminal Output
-
+<img width="1916" height="1138" alt="Screenshot 2026-12-17 201044" src="https://github.com/user-attachments/assets/ea22abb0-df12-4f08-9a42-559214f3ba71" />
 
 ## Outcomes and Problems
 
@@ -35,5 +36,5 @@ Due to this issue, I was unable to fully verify the communication with the PMOD 
 
 ## References
 
-- ECE 520/L Design Project Part 2 – SPI Sensor SoC Integration Lab Manual
+- Lab Manual
 - ChatGPT
